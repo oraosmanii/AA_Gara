@@ -17,10 +17,36 @@ and optional street is cleaned and no water is wasted.
 Each solution file was read back from disk and accepted by the two validators of
 the class repository (`clipp/validator.py` and `clipp/dp/objective.py`).
 
+## Second round: shorter time limit
+
+`AA-Gara-new-instances/`: the same three cities with a much shorter time limit.
+Still the highest possible score on all three.
+
+| Instance | Time limit (s) | Vehicles | Score | Routes used | Fleet time used | Run time |
+|---|---:|---:|---:|---:|---:|---:|
+| BR-Brasilia | 40,000 | 47 | 1.000000 | 27 | 56.1% | 1.5 s |
+| CN-Chongqing | 100,000 | 221 | 1.000000 | 143 | 64.1% | 8.2 s |
+| VN-Hanoi | 80,000 | 106 | 1.000000 | 60 | 54.9% | 9.2 s |
+
+## Test instances: Dortmund, Gimhae, Pretoria
+
+From the set of 100 test instances (large trucks only). With only large trucks
+every street that needs less than 30 wastes water, so the score cannot exceed
+the value in the "highest possible" column for any solver.
+
+| Instance | Junctions | Vehicles | Score | Highest possible | Routes used | Run time |
+|---|---:|---:|---:|---:|---:|---:|
+| DE-Dortmund | 54,353 | 44 | 0.483828 | 0.483828 | 6 | 2.0 s |
+| KR-Gimhae | 14,628 | 40 | 0.481331 | 0.481331 | 10 | 0.4 s |
+| ZA-Pretoria | 139,090 | 117 | 0.483499 | 0.483499 | 18 | 4.7 s |
+
 ## Files
 
 - `AA-Gara-instances/`: the three race instances.
-- `solutions/`: one `<instance>_solution.txt` per instance and `results.csv`.
+- `AA-Gara-new-instances/`: the second-round instances.
+- `solutions/`: postman, first round: one `<instance>_solution.txt` per instance and `results.csv`.
+- `postman/solutions-new/`: postman, second round.
+- `postman/solutions-test-instances/`: postman on Dortmund, Gimhae and Pretoria.
 - `postman/postman.py`: the solver. `postman/postman.md` describes it.
 
 ## Algorithm: postman solver

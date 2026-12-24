@@ -1,0 +1,4 @@
+instance,junctions,streets,vehicles,status,score,cap,gap,routes_used,fleet_time_used,seconds,note
+DE-Dortmund,54353,60904,44,VALID,0.483828,0.483828,0.000000,6,0.128,1.98,
+KR-Gimhae,14628,19161,40,VALID,0.481331,0.481331,0.000000,10,0.246,0.43,
+ZA-Pretoria,139090,182475,117,VALID,0.483499,0.483499,0.000000,18,0.150,4.68,
