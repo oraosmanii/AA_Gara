@@ -1,5 +1,0 @@
-instance,junctions,streets,vehicles,time_limit_s,alpha,status,score,coverage,efficiency,note
-j,100,400,8,113715,0.3,VALID,0.7933334189417381,0.5905491842126083,0.8802409481113653,
-m,200,1200,12,225514,0.7,VALID,0.7441246441590127,0.6851762757325375,0.8816708371541215,
-k,140,700,10,153676,0.5,NO VALID SOLUTION FOUND,,,,best attempt cleans 213 of 217 mandatory streets
-i,70,260,6,110457,0.0,IMPOSSIBLE,,,,medium and large trucks need at least 343169 s and have 331371 s
